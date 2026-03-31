@@ -2,7 +2,6 @@
 REST API Testing using Postman – Status code validation, response validation, and test scripts.
 
 This project demonstrates REST API testing performed using Postman.
-This project demonstrates REST API testing using Postman.
 
 API Operations Tested
 - GET user
